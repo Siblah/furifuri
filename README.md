@@ -6,7 +6,7 @@ There's a romaji mode too if you can't read kana yet. No shame.
 
 Works on Twitter, YouTube, Discord in the browser, pretty much whatever. Not the Discord app. It's a browser add-on, man.
 
-## why
+## why?
 
 Tried the top ones on Mozilla. Wasn't feeling it. I'm learning Japanese and got tired of looking up every single kanji. So I had [Claude](https://claude.ai) make this.
 
