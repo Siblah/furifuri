@@ -1,0 +1,54 @@
+{
+  "description": {
+    "message": "모든 웹사이트의 일본어 위에 히라가나 또는 로마자를 표시해 읽기와 학습을 돕습니다. 오프라인으로 작동합니다."
+  },
+  "show": {
+    "message": "후리가나 표시"
+  },
+  "size": {
+    "message": "크기"
+  },
+  "small": {
+    "message": "작게"
+  },
+  "medium": {
+    "message": "보통"
+  },
+  "large": {
+    "message": "크게"
+  },
+  "credit": {
+    "message": "$CLAUDE$로 제작. 오픈 소스(MIT).",
+    "placeholders": {
+      "claude": {
+        "content": "$1"
+      }
+    }
+  },
+  "blocked": {
+    "message": "끌 링크(한 줄에 하나씩)"
+  },
+  "notRecognized": {
+    "message": "링크가 아님: $LINKS$",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockSite": {
+    "message": "이 사이트에서 차단"
+  },
+  "allowSite": {
+    "message": "이 사이트에서 허용"
+  },
+  "reading": {
+    "message": "읽기"
+  },
+  "hiragana": {
+    "message": "히라가나"
+  },
+  "romaji": {
+    "message": "로마자"
+  }
+}

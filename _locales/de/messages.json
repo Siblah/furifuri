@@ -1,0 +1,54 @@
+{
+  "description": {
+    "message": "Zeigt Hiragana oder Romaji über japanischem Text, auf jeder Website. Hilft beim Lesen und Lernen. Arbeitet offline."
+  },
+  "show": {
+    "message": "Furigana anzeigen"
+  },
+  "size": {
+    "message": "Größe"
+  },
+  "small": {
+    "message": "Klein"
+  },
+  "medium": {
+    "message": "Mittel"
+  },
+  "large": {
+    "message": "Groß"
+  },
+  "credit": {
+    "message": "Erstellt mit $CLAUDE$. Open Source (MIT).",
+    "placeholders": {
+      "claude": {
+        "content": "$1"
+      }
+    }
+  },
+  "blocked": {
+    "message": "Aus auf diesen Links (einer pro Zeile)"
+  },
+  "notRecognized": {
+    "message": "Kein Link: $LINKS$",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockSite": {
+    "message": "Auf dieser Website blockieren"
+  },
+  "allowSite": {
+    "message": "Auf dieser Website erlauben"
+  },
+  "reading": {
+    "message": "Lesung"
+  },
+  "hiragana": {
+    "message": "Hiragana"
+  },
+  "romaji": {
+    "message": "Romaji"
+  }
+}

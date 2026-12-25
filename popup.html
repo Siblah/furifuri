@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>FuriFuri</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<label class="row"><span data-msg="show"></span><input type="checkbox" id="enabled"></label>
+<div id="siteRow"><b id="host"></b><button type="button" id="site"></button></div>
+<fieldset>
+  <legend data-msg="reading"></legend>
+  <label><input type="radio" name="mode" value="hiragana"><span data-msg="hiragana"></span></label>
+  <label><input type="radio" name="mode" value="romaji"><span data-msg="romaji"></span></label>
+</fieldset>
+<div class="slider">
+  <label for="size" data-msg="size"></label>
+  <input type="range" id="size" min="0" max="100" step="1">
+  <div class="steps" aria-hidden="true"><span data-msg="small"></span><span data-msg="medium"></span><span data-msg="large"></span></div>
+</div>
+<section>
+  <label for="off" data-msg="blocked"></label>
+  <textarea id="off" rows="5" spellcheck="false" placeholder="youtube.com&#10;https://x.com/nhk_news"></textarea>
+  <p id="bad" role="status" hidden></p>
+</section>
+<footer id="credit"></footer>
+<script src="links.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

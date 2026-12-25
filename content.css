@@ -1,0 +1,18 @@
+furigana-text { display: inline !important; }
+furigana-text ruby { ruby-position: over; ruby-align: center; }
+furigana-text rt {
+  font-size: max(var(--furigana-min, 10px), var(--furigana-em, 0.6em)) !important;
+  line-height: 1.15 !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  opacity: 0.8;
+  user-select: none;
+}
+/* Als erzeugter Inhalt landet die Lesung weder in der Zwischenablage noch im Seitentext. */
+furigana-text rt::after { content: attr(data-r); }
+/* Seiten wie YouTube begrenzen Titel auf eine feste Höhe. Mit Lesung braucht jede Zeile mehr Platz. */
+[data-furigana-grow="lines"] { max-height: none !important; }
+[data-furigana-grow="height"] { max-height: var(--furigana-max) !important; }
+/* Abstand, damit Romaji benachbarter Wörter nicht zusammenlaufen. */
+furigana-text[data-mode="romaji"] rt::after { content: "\2005" attr(data-r) "\2005"; }
+furigana-text[data-tight] rt { display: none !important; }

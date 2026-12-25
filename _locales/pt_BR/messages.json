@@ -1,0 +1,54 @@
+{
+  "description": {
+    "message": "Mostra hiragana ou romaji acima do texto japonês em qualquer site, para ler e aprender. Funciona offline."
+  },
+  "show": {
+    "message": "Mostrar furigana"
+  },
+  "size": {
+    "message": "Tamanho"
+  },
+  "small": {
+    "message": "Pequeno"
+  },
+  "medium": {
+    "message": "Médio"
+  },
+  "large": {
+    "message": "Grande"
+  },
+  "credit": {
+    "message": "Criado com $CLAUDE$. Código aberto (MIT).",
+    "placeholders": {
+      "claude": {
+        "content": "$1"
+      }
+    }
+  },
+  "blocked": {
+    "message": "Desativado nestes links (um por linha)"
+  },
+  "notRecognized": {
+    "message": "Não é um link: $LINKS$",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockSite": {
+    "message": "Bloquear neste site"
+  },
+  "allowSite": {
+    "message": "Permitir neste site"
+  },
+  "reading": {
+    "message": "Leitura"
+  },
+  "hiragana": {
+    "message": "Hiragana"
+  },
+  "romaji": {
+    "message": "Romaji"
+  }
+}

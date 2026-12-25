@@ -1,0 +1,54 @@
+{
+  "description": {
+    "message": "ウェブサイトの日本語の上にひらがなかローマ字を表示し、読む練習を助けます。オフラインで動作します。"
+  },
+  "show": {
+    "message": "ふりがなを表示"
+  },
+  "size": {
+    "message": "サイズ"
+  },
+  "small": {
+    "message": "小"
+  },
+  "medium": {
+    "message": "中"
+  },
+  "large": {
+    "message": "大"
+  },
+  "credit": {
+    "message": "$CLAUDE$ で作成。オープンソース（MIT）。",
+    "placeholders": {
+      "claude": {
+        "content": "$1"
+      }
+    }
+  },
+  "blocked": {
+    "message": "オフにするリンク（1行に1つ）"
+  },
+  "notRecognized": {
+    "message": "リンクではありません: $LINKS$",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockSite": {
+    "message": "このサイトでブロック"
+  },
+  "allowSite": {
+    "message": "このサイトで許可"
+  },
+  "reading": {
+    "message": "読み方"
+  },
+  "hiragana": {
+    "message": "ひらがな"
+  },
+  "romaji": {
+    "message": "ローマ字"
+  }
+}

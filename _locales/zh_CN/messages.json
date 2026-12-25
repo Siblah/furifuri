@@ -1,0 +1,54 @@
+{
+  "description": {
+    "message": "在所有网站的日文上方显示平假名或罗马字，帮助阅读和学习。离线运行。"
+  },
+  "show": {
+    "message": "显示振假名"
+  },
+  "size": {
+    "message": "大小"
+  },
+  "small": {
+    "message": "小"
+  },
+  "medium": {
+    "message": "中"
+  },
+  "large": {
+    "message": "大"
+  },
+  "credit": {
+    "message": "使用 $CLAUDE$ 制作。开源（MIT）。",
+    "placeholders": {
+      "claude": {
+        "content": "$1"
+      }
+    }
+  },
+  "blocked": {
+    "message": "在这些链接上关闭（每行一个）"
+  },
+  "notRecognized": {
+    "message": "不是链接：$LINKS$",
+    "placeholders": {
+      "links": {
+        "content": "$1"
+      }
+    }
+  },
+  "blockSite": {
+    "message": "在此网站上禁用"
+  },
+  "allowSite": {
+    "message": "在此网站上允许"
+  },
+  "reading": {
+    "message": "读音"
+  },
+  "hiragana": {
+    "message": "平假名"
+  },
+  "romaji": {
+    "message": "罗马字"
+  }
+}
